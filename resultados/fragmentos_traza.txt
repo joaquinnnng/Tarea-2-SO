@@ -1,0 +1,70 @@
+===== Politica lectores (configuracion 5) =====
+    15  hebra  3  Lectora    Entra
+    16  hebra  8  Escritora  Pide    <- la escritora pide (queda pendiente)
+    17  hebra  0  Lectora    Sale 
+    18  hebra  0  Lectora    Pide 
+    19  hebra  0  Lectora    Entra   <- lectora entra con la escritora pendiente
+    20  hebra  4  Lectora    Sale 
+    21  hebra  4  Lectora    Pide 
+    22  hebra  4  Lectora    Entra   <- lectora entra con la escritora pendiente
+    23  hebra  2  Lectora    Sale 
+    24  hebra  2  Lectora    Pide 
+   ... (4773 anotaciones omitidas; mientras la escritora espera entran 1592 lecturas en total) ...
+  4798  hebra  0  Lectora    Pide 
+  4799  hebra  0  Lectora    Entra   <- lectora entra con la escritora pendiente
+  4800  hebra  0  Lectora    Sale 
+  4801  hebra  8  Escritora  Entra   <- recien aqui entra la escritora
+  4802  hebra  8  Escritora  Sale 
+
+===== Politica escritores (configuracion 2) =====
+   334  hebra  4  Lectora    Entra
+   335  hebra  7  Escritora  Pide    <- escritora pide
+   336  hebra  0  Lectora    Sale 
+   337  hebra  0  Lectora    Pide    <- lectora pide con escritora pendiente: espera
+   338  hebra  3  Lectora    Sale 
+   339  hebra  3  Lectora    Pide 
+   340  hebra  5  Lectora    Sale 
+   341  hebra  5  Lectora    Pide 
+   342  hebra  2  Lectora    Sale 
+   343  hebra  2  Lectora    Pide 
+   344  hebra  4  Lectora    Sale 
+   345  hebra  4  Lectora    Pide 
+   346  hebra  7  Escritora  Entra   <- entra la escritora
+   347  hebra  7  Escritora  Sale 
+   348  hebra  7  Escritora  Pide 
+   349  hebra  7  Escritora  Entra
+   350  hebra  7  Escritora  Sale 
+   351  hebra  7  Escritora  Pide 
+   352  hebra  7  Escritora  Entra
+   353  hebra  7  Escritora  Sale 
+   354  hebra  3  Lectora    Entra
+   355  hebra  7  Escritora  Pide 
+   356  hebra  3  Lectora    Sale 
+   357  hebra  3  Lectora    Pide 
+   358  hebra  7  Escritora  Entra
+   359  hebra  7  Escritora  Sale 
+   360  hebra  2  Lectora    Entra
+   361  hebra  5  Lectora    Entra
+   362  hebra  0  Lectora    Entra   <- recien ahora entra la lectora
+
+===== Politica fifo (configuracion 2) =====
+     4  hebra  4  Lectora    Pide   turno 2
+     5  hebra  4  Lectora    Entra  turno 2   <- turno 2: lectora entra
+     6  hebra  5  Lectora    Pide   turno 3
+     7  hebra  5  Lectora    Entra  turno 3   <- turno 3: entra junto a la anterior
+     8  hebra  6  Escritora  Pide   turno 4   <- escritora pide (turno 4): espera a las lectoras
+     9  hebra  2  Lectora    Pide   turno 5
+    10  hebra  1  Lectora    Pide   turno 6
+    11  hebra  7  Escritora  Pide   turno 7
+    12  hebra  4  Lectora    Sale   turno 2
+    13  hebra  4  Lectora    Pide   turno 8
+    14  hebra  0  Lectora    Sale   turno 0
+    15  hebra  0  Lectora    Pide   turno 9
+    16  hebra  3  Lectora    Sale   turno 1
+    17  hebra  3  Lectora    Pide   turno 10
+    18  hebra  5  Lectora    Sale   turno 3
+    19  hebra  5  Lectora    Pide   turno 11
+    20  hebra  6  Escritora  Entra  turno 4   <- turno 4: entra la escritora
+    21  hebra  6  Escritora  Sale   turno 4
+    22  hebra  2  Lectora    Entra  turno 5
+
